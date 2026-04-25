@@ -119,4 +119,4 @@ This project is intended for educational purposes.
 
 ---
 
-**Note**: This is a frontend-only template. Backend API implementation is required to make the application fully functional.
+**Note**: This is a frontend-only template. Backend API implementation is required to make the application fully functional..
